@@ -1,5 +1,5 @@
 {
-  "updated_at": "08:23 - 01/12/2026",
+  "updated_at": "08:20 - 02/12/2026",
   "kpi_tong": [
     {
       "id": 1,
@@ -51,22 +51,6 @@
     },
     {
       "id": 4,
-      "ma": "8284",
-      "name": "Lê Nhựt Toàn",
-      "full_name": "8284 - Lê Nhựt Toàn - Customer Service - CTO",
-      "team": "Team CTO 1",
-      "level": "3",
-      "kpi_ticket": 950.0,
-      "slg_kh": 992.0,
-      "pct_kpi_ticket": 1.04421052631579,
-      "kpi_cv": 1100.0,
-      "slg_cv": 1185.0,
-      "pct_kpi_cv": 1.07727272727273,
-      "no_ticket_2ht": 165,
-      "pct_kpi_tong": 1.06074162679426
-    },
-    {
-      "id": 5,
       "ma": "8171",
       "name": "Nguyễn Thị Ngọc Trâm",
       "full_name": "8171 - Nguyễn Thị Ngọc Trâm - Customer Service - CTO",
@@ -80,6 +64,22 @@
       "pct_kpi_cv": 1.11288,
       "no_ticket_2ht": 91,
       "pct_kpi_tong": 1.05939833333333
+    },
+    {
+      "id": 5,
+      "ma": "8284",
+      "name": "Lê Nhựt Toàn",
+      "full_name": "8284 - Lê Nhựt Toàn - Customer Service - CTO",
+      "team": "Team CTO 1",
+      "level": "3",
+      "kpi_ticket": 950.0,
+      "slg_kh": 991.0,
+      "pct_kpi_ticket": 1.04315789473684,
+      "kpi_cv": 1100.0,
+      "slg_cv": 1183.0,
+      "pct_kpi_cv": 1.07545454545455,
+      "no_ticket_2ht": 164,
+      "pct_kpi_tong": 1.05930622009569
     },
     {
       "id": 6,
@@ -231,40 +231,40 @@
       "user_name": "Bùi Đăng Quang",
       "shifts": {
         "Khác": {
-          "hours": 27.5,
-          "cv": 127.7,
-          "kh": 86.2,
-          "pct_kpi": 0.0883
+          "hours": 7.0,
+          "cv": 40.0,
+          "kh": 12.0,
+          "pct_kpi": 0.0208
         },
         "S": {
-          "hours": 25.5,
-          "cv": 81.6,
-          "kh": 74.6,
-          "pct_kpi": 0.0653
+          "hours": 27.0,
+          "cv": 86.6,
+          "kh": 79.6,
+          "pct_kpi": 0.0695
         },
         "HCS": {
-          "hours": 66.5,
-          "cv": 501.4,
-          "kh": 386.9,
-          "pct_kpi": 0.3687
+          "hours": 70.0,
+          "cv": 517.8,
+          "kh": 401.8,
+          "pct_kpi": 0.3818
         },
         "TR": {
-          "hours": 8.0,
-          "cv": 18.3,
-          "kh": 16.3,
-          "pct_kpi": 0.0144
+          "hours": 10.0,
+          "cv": 20.3,
+          "kh": 18.3,
+          "pct_kpi": 0.0161
         },
         "HCC": {
-          "hours": 95.0,
-          "cv": 632.0,
-          "kh": 507.5,
-          "pct_kpi": 0.4738
+          "hours": 104.5,
+          "cv": 674.8,
+          "kh": 541.3,
+          "pct_kpi": 0.5056
         },
         "T": {
-          "hours": 28.0,
-          "cv": 102.9,
-          "kh": 87.4,
-          "pct_kpi": 0.0793
+          "hours": 32.0,
+          "cv": 124.4,
+          "kh": 105.9,
+          "pct_kpi": 0.096
         },
         "Total": {
           "hours": 250.5,
@@ -278,40 +278,40 @@
       "user_name": "Đoàn Thị Ngọc Duyên",
       "shifts": {
         "Khác": {
-          "hours": 34.0,
-          "cv": 120.8,
-          "kh": 102.8,
-          "pct_kpi": 0.1724
+          "hours": 4.0,
+          "cv": 12.0,
+          "kh": 9.0,
+          "pct_kpi": 0.0162
         },
         "S": {
-          "hours": 13.5,
-          "cv": 13.0,
-          "kh": 12.0,
-          "pct_kpi": 0.0193
+          "hours": 15.0,
+          "cv": 17.0,
+          "kh": 15.0,
+          "pct_kpi": 0.0247
         },
         "HCS": {
-          "hours": 73.5,
-          "cv": 196.7,
-          "kh": 159.2,
-          "pct_kpi": 0.2742
+          "hours": 80.5,
+          "cv": 207.3,
+          "kh": 165.8,
+          "pct_kpi": 0.2875
         },
         "TR": {
-          "hours": 18.0,
-          "cv": 32.4,
-          "kh": 25.4,
-          "pct_kpi": 0.0445
+          "hours": 22.0,
+          "cv": 35.6,
+          "kh": 28.6,
+          "pct_kpi": 0.0495
         },
         "HCC": {
-          "hours": 104.5,
-          "cv": 290.7,
-          "kh": 249.2,
-          "pct_kpi": 0.4163
+          "hours": 114.0,
+          "cv": 339.2,
+          "kh": 292.2,
+          "pct_kpi": 0.4869
         },
         "T": {
-          "hours": 48.0,
-          "cv": 70.9,
-          "kh": 58.4,
-          "pct_kpi": 0.0997
+          "hours": 56.0,
+          "cv": 113.4,
+          "kh": 96.4,
+          "pct_kpi": 0.1618
         },
         "Total": {
           "hours": 291.5,
@@ -325,40 +325,40 @@
       "user_name": "Hồ Hồng Nhi",
       "shifts": {
         "Khác": {
-          "hours": 47.0,
-          "cv": 116.5,
-          "kh": 104.5,
-          "pct_kpi": 0.0901
+          "hours": 19.0,
+          "cv": 8.9,
+          "kh": 8.9,
+          "pct_kpi": 0.0073
         },
         "S": {
-          "hours": 18.0,
-          "cv": 43.6,
-          "kh": 40.6,
-          "pct_kpi": 0.0344
+          "hours": 19.5,
+          "cv": 45.9,
+          "kh": 42.9,
+          "pct_kpi": 0.0362
         },
         "HCS": {
-          "hours": 77.0,
-          "cv": 340.5,
-          "kh": 313.5,
-          "pct_kpi": 0.2668
+          "hours": 84.0,
+          "cv": 370.2,
+          "kh": 339.2,
+          "pct_kpi": 0.2894
         },
         "TR": {
-          "hours": 28.0,
-          "cv": 63.1,
-          "kh": 61.1,
-          "pct_kpi": 0.0507
+          "hours": 30.0,
+          "cv": 68.5,
+          "kh": 65.0,
+          "pct_kpi": 0.0545
         },
         "HCC": {
-          "hours": 104.5,
-          "cv": 497.9,
-          "kh": 457.9,
-          "pct_kpi": 0.39
+          "hours": 114.0,
+          "cv": 522.2,
+          "kh": 476.7,
+          "pct_kpi": 0.4075
         },
         "T": {
-          "hours": 72.0,
-          "cv": 255.3,
-          "kh": 239.3,
-          "pct_kpi": 0.2018
+          "hours": 80.0,
+          "cv": 301.2,
+          "kh": 284.2,
+          "pct_kpi": 0.2389
         },
         "Total": {
           "hours": 346.5,
@@ -372,46 +372,46 @@
       "user_name": "Lê Nhựt Toàn",
       "shifts": {
         "Khác": {
-          "hours": 30.0,
-          "cv": 90.1,
-          "kh": 79.6,
-          "pct_kpi": 0.0828
+          "hours": 4.0,
+          "cv": 0.5,
+          "kh": 0.0,
+          "pct_kpi": 0.0002
         },
         "S": {
-          "hours": 16.5,
-          "cv": 22.6,
-          "kh": 20.6,
-          "pct_kpi": 0.0211
+          "hours": 18.0,
+          "cv": 23.6,
+          "kh": 21.6,
+          "pct_kpi": 0.0221
         },
         "HCS": {
-          "hours": 77.0,
-          "cv": 369.8,
-          "kh": 311.3,
-          "pct_kpi": 0.3319
+          "hours": 84.0,
+          "cv": 388.0,
+          "kh": 327.5,
+          "pct_kpi": 0.3487
         },
         "TR": {
-          "hours": 26.0,
-          "cv": 79.5,
-          "kh": 64.5,
-          "pct_kpi": 0.0701
+          "hours": 30.0,
+          "cv": 89.0,
+          "kh": 70.5,
+          "pct_kpi": 0.0776
         },
         "HCC": {
-          "hours": 99.75,
-          "cv": 475.1,
-          "kh": 389.6,
-          "pct_kpi": 0.421
+          "hours": 109.25,
+          "cv": 520.0,
+          "kh": 433.0,
+          "pct_kpi": 0.4643
         },
         "T": {
-          "hours": 64.0,
-          "cv": 147.9,
-          "kh": 126.4,
-          "pct_kpi": 0.1338
+          "hours": 68.0,
+          "cv": 161.9,
+          "kh": 138.4,
+          "pct_kpi": 0.1464
         },
         "Total": {
           "hours": 313.25,
-          "cv": 1185.0,
-          "kh": 992.0,
-          "pct_kpi": 1.0607
+          "cv": 1183.0,
+          "kh": 991.0,
+          "pct_kpi": 1.0593
         }
       }
     },
@@ -419,22 +419,22 @@
       "user_name": "Lê Thị Trúc Linh",
       "shifts": {
         "Khác": {
-          "hours": 14.5,
-          "cv": 38.9,
-          "kh": 53.9,
-          "pct_kpi": 0.038
+          "hours": 4.75,
+          "cv": 19.3,
+          "kh": 35.3,
+          "pct_kpi": 0.0224
         },
         "S": {
-          "hours": 27.0,
-          "cv": 67.2,
-          "kh": 97.2,
-          "pct_kpi": 0.0674
+          "hours": 28.5,
+          "cv": 67.7,
+          "kh": 98.2,
+          "pct_kpi": 0.068
         },
         "HCS": {
-          "hours": 77.0,
-          "cv": 466.3,
-          "kh": 643.3,
-          "pct_kpi": 0.4546
+          "hours": 80.5,
+          "cv": 476.6,
+          "kh": 652.6,
+          "pct_kpi": 0.4626
         },
         "TR": {
           "hours": 18.0,
@@ -443,10 +443,10 @@
           "pct_kpi": 0.0167
         },
         "HCC": {
-          "hours": 109.25,
-          "cv": 457.9,
-          "kh": 486.9,
-          "pct_kpi": 0.386
+          "hours": 114.0,
+          "cv": 466.7,
+          "kh": 495.2,
+          "pct_kpi": 0.393
         },
         "T": {
           "hours": 64.0,
@@ -513,40 +513,40 @@
       "user_name": "Lưu Cẩm Tú",
       "shifts": {
         "Khác": {
-          "hours": 24.0,
-          "cv": 108.0,
-          "kh": 95.0,
-          "pct_kpi": 0.0738
+          "hours": 8.25,
+          "cv": 5.0,
+          "kh": 4.0,
+          "pct_kpi": 0.0033
         },
         "S": {
-          "hours": 28.5,
-          "cv": 120.0,
-          "kh": 108.0,
-          "pct_kpi": 0.0829
+          "hours": 30.0,
+          "cv": 123.3,
+          "kh": 111.3,
+          "pct_kpi": 0.0853
         },
         "HCS": {
-          "hours": 80.5,
-          "cv": 523.3,
-          "kh": 471.3,
-          "pct_kpi": 0.3614
+          "hours": 84.0,
+          "cv": 552.4,
+          "kh": 498.4,
+          "pct_kpi": 0.3819
         },
         "TR": {
-          "hours": 16.0,
-          "cv": 29.4,
-          "kh": 28.4,
-          "pct_kpi": 0.021
+          "hours": 18.0,
+          "cv": 30.4,
+          "kh": 29.4,
+          "pct_kpi": 0.0217
         },
         "HCC": {
-          "hours": 114.0,
-          "cv": 560.6,
-          "kh": 497.6,
-          "pct_kpi": 0.3845
+          "hours": 118.75,
+          "cv": 592.9,
+          "kh": 524.4,
+          "pct_kpi": 0.406
         },
         "T": {
-          "hours": 48.0,
-          "cv": 273.0,
-          "kh": 241.0,
-          "pct_kpi": 0.1868
+          "hours": 52.0,
+          "cv": 310.3,
+          "kh": 273.8,
+          "pct_kpi": 0.2122
         },
         "Total": {
           "hours": 311.0,
@@ -560,22 +560,22 @@
       "user_name": "Nguyễn Hửu Thuận",
       "shifts": {
         "Khác": {
-          "hours": 13.75,
-          "cv": 30.2,
-          "kh": 30.2,
-          "pct_kpi": 0.0326
+          "hours": 0.0,
+          "cv": 0.0,
+          "kh": 0.0,
+          "pct_kpi": 0.0
         },
         "S": {
-          "hours": 19.5,
-          "cv": 45.1,
-          "kh": 41.6,
-          "pct_kpi": 0.0466
+          "hours": 21.0,
+          "cv": 46.1,
+          "kh": 42.6,
+          "pct_kpi": 0.0477
         },
         "HCS": {
-          "hours": 70.0,
-          "cv": 326.6,
-          "kh": 282.6,
-          "pct_kpi": 0.3263
+          "hours": 73.5,
+          "cv": 337.5,
+          "kh": 293.5,
+          "pct_kpi": 0.3381
         },
         "TR": {
           "hours": 22.0,
@@ -584,16 +584,16 @@
           "pct_kpi": 0.0375
         },
         "HCC": {
-          "hours": 104.5,
-          "cv": 437.3,
-          "kh": 372.3,
-          "pct_kpi": 0.4334
+          "hours": 109.25,
+          "cv": 447.6,
+          "kh": 382.6,
+          "pct_kpi": 0.4445
         },
         "T": {
-          "hours": 44.0,
-          "cv": 169.9,
-          "kh": 140.9,
-          "pct_kpi": 0.1662
+          "hours": 48.0,
+          "cv": 177.9,
+          "kh": 148.9,
+          "pct_kpi": 0.1748
         },
         "Total": {
           "hours": 273.75,
@@ -607,10 +607,10 @@
       "user_name": "Nguyễn Thanh Tố Trân",
       "shifts": {
         "Khác": {
-          "hours": 27.25,
-          "cv": 94.5,
-          "kh": 86.0,
-          "pct_kpi": 0.1145
+          "hours": 4.75,
+          "cv": 7.5,
+          "kh": 7.0,
+          "pct_kpi": 0.0092
         },
         "S": {
           "hours": 21.0,
@@ -619,28 +619,28 @@
           "pct_kpi": 0.0469
         },
         "HCS": {
-          "hours": 73.5,
-          "cv": 241.4,
-          "kh": 215.4,
-          "pct_kpi": 0.2898
+          "hours": 80.5,
+          "cv": 279.9,
+          "kh": 250.4,
+          "pct_kpi": 0.3364
         },
         "TR": {
-          "hours": 14.0,
-          "cv": 19.7,
-          "kh": 19.2,
-          "pct_kpi": 0.0247
+          "hours": 16.0,
+          "cv": 24.7,
+          "kh": 23.2,
+          "pct_kpi": 0.0304
         },
         "HCC": {
-          "hours": 104.5,
-          "cv": 340.2,
-          "kh": 322.2,
-          "pct_kpi": 0.4205
+          "hours": 114.0,
+          "cv": 378.7,
+          "kh": 357.2,
+          "pct_kpi": 0.4672
         },
         "T": {
-          "hours": 48.0,
-          "cv": 105.3,
-          "kh": 98.8,
-          "pct_kpi": 0.1296
+          "hours": 52.0,
+          "cv": 110.3,
+          "kh": 103.8,
+          "pct_kpi": 0.1359
         },
         "Total": {
           "hours": 288.25,
@@ -654,10 +654,10 @@
       "user_name": "Nguyễn Thị Ngọc Trâm",
       "shifts": {
         "Khác": {
-          "hours": 25.25,
-          "cv": 46.0,
-          "kh": 41.5,
-          "pct_kpi": 0.0357
+          "hours": 15.0,
+          "cv": 8.9,
+          "kh": 8.9,
+          "pct_kpi": 0.0073
         },
         "S": {
           "hours": 15.0,
@@ -666,22 +666,22 @@
           "pct_kpi": 0.0129
         },
         "HCS": {
-          "hours": 66.5,
-          "cv": 365.4,
-          "kh": 315.4,
-          "pct_kpi": 0.2776
+          "hours": 70.0,
+          "cv": 377.4,
+          "kh": 325.9,
+          "pct_kpi": 0.2868
         },
         "TR": {
-          "hours": 30.0,
-          "cv": 77.6,
-          "kh": 71.1,
-          "pct_kpi": 0.0607
+          "hours": 32.0,
+          "cv": 82.4,
+          "kh": 75.4,
+          "pct_kpi": 0.0644
         },
         "HCC": {
-          "hours": 104.5,
-          "cv": 518.6,
-          "kh": 430.6,
-          "pct_kpi": 0.3869
+          "hours": 109.25,
+          "cv": 538.9,
+          "kh": 448.4,
+          "pct_kpi": 0.4024
         },
         "T": {
           "hours": 76.0,
@@ -748,10 +748,10 @@
       "user_name": "Ông Minh Nhựt",
       "shifts": {
         "Khác": {
-          "hours": 4.0,
-          "cv": 9.0,
-          "kh": 9.0,
-          "pct_kpi": 0.0408
+          "hours": 0.0,
+          "cv": 0.0,
+          "kh": 0.0,
+          "pct_kpi": 0.0
         },
         "S": {
           "hours": 0.0,
@@ -778,10 +778,10 @@
           "pct_kpi": 0.0
         },
         "T": {
-          "hours": 0.0,
-          "cv": 0.0,
-          "kh": 0.0,
-          "pct_kpi": 0.0
+          "hours": 4.0,
+          "cv": 9.0,
+          "kh": 9.0,
+          "pct_kpi": 0.0408
         },
         "Total": {
           "hours": 4.0,
@@ -795,40 +795,40 @@
       "user_name": "Phạm Hoàng Hậu",
       "shifts": {
         "Khác": {
-          "hours": 25.5,
-          "cv": 75.7,
-          "kh": 64.7,
-          "pct_kpi": 0.0685
+          "hours": 0.0,
+          "cv": 0.0,
+          "kh": 0.0,
+          "pct_kpi": 0.0
         },
         "S": {
-          "hours": 22.5,
-          "cv": 69.8,
-          "kh": 49.8,
-          "pct_kpi": 0.0579
+          "hours": 25.5,
+          "cv": 75.8,
+          "kh": 54.8,
+          "pct_kpi": 0.0633
         },
         "HCS": {
-          "hours": 70.0,
-          "cv": 367.3,
-          "kh": 288.8,
-          "pct_kpi": 0.319
+          "hours": 77.0,
+          "cv": 403.1,
+          "kh": 320.6,
+          "pct_kpi": 0.352
         },
         "TR": {
-          "hours": 14.0,
-          "cv": 19.5,
-          "kh": 15.5,
-          "pct_kpi": 0.017
+          "hours": 16.0,
+          "cv": 20.7,
+          "kh": 16.7,
+          "pct_kpi": 0.0182
         },
         "HCC": {
-          "hours": 104.5,
-          "cv": 545.0,
-          "kh": 432.5,
-          "pct_kpi": 0.4754
+          "hours": 114.0,
+          "cv": 574.7,
+          "kh": 457.2,
+          "pct_kpi": 0.5019
         },
         "T": {
-          "hours": 36.0,
-          "cv": 123.8,
-          "kh": 93.8,
-          "pct_kpi": 0.1056
+          "hours": 40.0,
+          "cv": 126.8,
+          "kh": 95.8,
+          "pct_kpi": 0.1081
         },
         "Total": {
           "hours": 272.5,
@@ -842,22 +842,22 @@
       "user_name": "Trương Thiết Long",
       "shifts": {
         "Khác": {
-          "hours": 9.75,
-          "cv": 23.0,
-          "kh": 18.0,
-          "pct_kpi": 0.0199
+          "hours": 0.0,
+          "cv": 1.5,
+          "kh": 0.0,
+          "pct_kpi": 0.0007
         },
         "S": {
-          "hours": 28.5,
-          "cv": 102.6,
-          "kh": 79.1,
-          "pct_kpi": 0.0883
+          "hours": 30.0,
+          "cv": 105.1,
+          "kh": 81.1,
+          "pct_kpi": 0.0905
         },
         "HCS": {
-          "hours": 77.0,
-          "cv": 412.6,
-          "kh": 342.1,
-          "pct_kpi": 0.3676
+          "hours": 80.5,
+          "cv": 420.6,
+          "kh": 348.1,
+          "pct_kpi": 0.3744
         },
         "TR": {
           "hours": 16.0,
@@ -866,10 +866,10 @@
           "pct_kpi": 0.0373
         },
         "HCC": {
-          "hours": 109.25,
-          "cv": 452.1,
-          "kh": 374.6,
-          "pct_kpi": 0.4027
+          "hours": 114.0,
+          "cv": 463.1,
+          "kh": 384.6,
+          "pct_kpi": 0.4129
         },
         "T": {
           "hours": 48.0,
@@ -888,10 +888,10 @@
   ],
   "summary": {
     "total_staff": 14,
-    "avg_kpi": 91.58,
-    "total_ticket": 12509.7,
-    "total_cv": 13980.2,
-    "total_ticket_2ht": 1112,
+    "avg_kpi": 91.57,
+    "total_ticket": 12508.7,
+    "total_cv": 13978.2,
+    "total_ticket_2ht": 1111,
     "top_performer": "Lê Thị Trúc Linh",
     "top_kpi": 122.3
   }
