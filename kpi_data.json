@@ -1,101 +1,101 @@
 {
-  "updated_at": "08:20 - 10/12/2026",
+  "updated_at": "08:31 - 11/12/2026",
   "kpi_tong": [
     {
       "id": 1,
-      "ma": "8274",
-      "name": "Nguyễn Hửu Thuận",
-      "full_name": "8274 - Nguyễn Hửu Thuận - Customer Service - CTO",
-      "team": "Team CTO 1",
-      "level": "2",
-      "kpi_ticket": 850.0,
-      "slg_kh": 396.9,
-      "pct_kpi_ticket": 0.466941176470588,
-      "kpi_cv": 1020.0,
-      "slg_cv": 450.4,
-      "pct_kpi_cv": 0.44156862745098,
-      "no_ticket_2ht": 46,
-      "pct_kpi_tong": 0.454254901960784
-    },
-    {
-      "id": 2,
-      "ma": "8805",
-      "name": "Nguyễn Thị Việt Trinh",
-      "full_name": "8805 - Nguyễn Thị Việt Trinh - Customer Service - CTO",
-      "team": "Team CTO 1",
-      "level": "1",
-      "kpi_ticket": 630.0,
-      "slg_kh": 246.4,
-      "pct_kpi_ticket": 0.391111111111111,
-      "kpi_cv": 665.0,
-      "slg_cv": 291.4,
-      "pct_kpi_cv": 0.438195488721804,
-      "no_ticket_2ht": 15,
-      "pct_kpi_tong": 0.414653299916458
-    },
-    {
-      "id": 3,
       "ma": "8131",
       "name": "Lê Thị Trúc Linh",
       "full_name": "8131 - Lê Thị Trúc Linh - Customer Service - CTO",
       "team": "Team CTO 1",
       "level": "3",
       "kpi_ticket": 1200.0,
-      "slg_kh": 572.6,
-      "pct_kpi_ticket": 0.477166666666667,
+      "slg_kh": 747.1,
+      "pct_kpi_ticket": 0.622583333333333,
       "kpi_cv": 1250.0,
-      "slg_cv": 436.6,
-      "pct_kpi_cv": 0.34928,
-      "no_ticket_2ht": 11,
-      "pct_kpi_tong": 0.413223333333333
+      "slg_cv": 536.6,
+      "pct_kpi_cv": 0.42928,
+      "no_ticket_2ht": 12,
+      "pct_kpi_tong": 0.525931666666667
     },
     {
-      "id": 4,
+      "id": 2,
+      "ma": "8274",
+      "name": "Nguyễn Hửu Thuận",
+      "full_name": "8274 - Nguyễn Hửu Thuận - Customer Service - CTO",
+      "team": "Team CTO 1",
+      "level": "2",
+      "kpi_ticket": 850.0,
+      "slg_kh": 452.1,
+      "pct_kpi_ticket": 0.531882352941176,
+      "kpi_cv": 1020.0,
+      "slg_cv": 510.1,
+      "pct_kpi_cv": 0.500098039215686,
+      "no_ticket_2ht": 49,
+      "pct_kpi_tong": 0.515990196078431
+    },
+    {
+      "id": 3,
       "ma": "8116",
       "name": "Lưu Cẩm Tú",
       "full_name": "8116 - Lưu Cẩm Tú - Customer Service - CTO",
       "team": "Team CTO 1",
       "level": "4",
       "kpi_ticket": 1350.0,
-      "slg_kh": 538.1,
-      "pct_kpi_ticket": 0.398592592592593,
+      "slg_kh": 612.5,
+      "pct_kpi_ticket": 0.453703703703704,
       "kpi_cv": 1400.0,
-      "slg_cv": 588.6,
-      "pct_kpi_cv": 0.420428571428571,
-      "no_ticket_2ht": 14,
-      "pct_kpi_tong": 0.409510582010582
+      "slg_cv": 675.5,
+      "pct_kpi_cv": 0.4825,
+      "no_ticket_2ht": 20,
+      "pct_kpi_tong": 0.468101851851852
+    },
+    {
+      "id": 4,
+      "ma": "8805",
+      "name": "Nguyễn Thị Việt Trinh",
+      "full_name": "8805 - Nguyễn Thị Việt Trinh - Customer Service - CTO",
+      "team": "Team CTO 1",
+      "level": "1",
+      "kpi_ticket": 630.0,
+      "slg_kh": 271.4,
+      "pct_kpi_ticket": 0.430793650793651,
+      "kpi_cv": 665.0,
+      "slg_cv": 320.4,
+      "pct_kpi_cv": 0.481804511278195,
+      "no_ticket_2ht": 18,
+      "pct_kpi_tong": 0.456299081035923
     },
     {
       "id": 5,
-      "ma": "8171",
-      "name": "Nguyễn Thị Ngọc Trâm",
-      "full_name": "8171 - Nguyễn Thị Ngọc Trâm - Customer Service - CTO",
-      "team": "Team CTO 1",
-      "level": "3",
-      "kpi_ticket": 1200.0,
-      "slg_kh": 459.2,
-      "pct_kpi_ticket": 0.382666666666667,
-      "kpi_cv": 1250.0,
-      "slg_cv": 528.2,
-      "pct_kpi_cv": 0.42256,
-      "no_ticket_2ht": 33,
-      "pct_kpi_tong": 0.402613333333333
-    },
-    {
-      "id": 6,
       "ma": "8285",
       "name": "Trương Thiết Long",
       "full_name": "8285 - Trương Thiết Long - Customer Service - CTO",
       "team": "Team CTO 1",
       "level": "3",
       "kpi_ticket": 950.0,
-      "slg_kh": 366.0,
-      "pct_kpi_ticket": 0.385263157894737,
+      "slg_kh": 414.5,
+      "pct_kpi_ticket": 0.436315789473684,
       "kpi_cv": 1100.0,
-      "slg_cv": 431.0,
-      "pct_kpi_cv": 0.391818181818182,
-      "no_ticket_2ht": 57,
-      "pct_kpi_tong": 0.388540669856459
+      "slg_cv": 486.5,
+      "pct_kpi_cv": 0.442272727272727,
+      "no_ticket_2ht": 62,
+      "pct_kpi_tong": 0.439294258373206
+    },
+    {
+      "id": 6,
+      "ma": "8171",
+      "name": "Nguyễn Thị Ngọc Trâm",
+      "full_name": "8171 - Nguyễn Thị Ngọc Trâm - Customer Service - CTO",
+      "team": "Team CTO 1",
+      "level": "3",
+      "kpi_ticket": 1200.0,
+      "slg_kh": 465.2,
+      "pct_kpi_ticket": 0.387666666666667,
+      "kpi_cv": 1250.0,
+      "slg_cv": 537.2,
+      "pct_kpi_cv": 0.42976,
+      "no_ticket_2ht": 33,
+      "pct_kpi_tong": 0.408713333333333
     },
     {
       "id": 7,
@@ -105,13 +105,13 @@
       "team": "Team CTO 1",
       "level": "5",
       "kpi_ticket": 1100.0,
-      "slg_kh": 369.6,
-      "pct_kpi_ticket": 0.336,
+      "slg_kh": 400.7,
+      "pct_kpi_ticket": 0.364272727272727,
       "kpi_cv": 1300.0,
-      "slg_cv": 479.6,
-      "pct_kpi_cv": 0.368923076923077,
-      "no_ticket_2ht": 19,
-      "pct_kpi_tong": 0.352461538461538
+      "slg_cv": 513.7,
+      "pct_kpi_cv": 0.395153846153846,
+      "no_ticket_2ht": 21,
+      "pct_kpi_tong": 0.379713286713287
     },
     {
       "id": 8,
@@ -121,45 +121,45 @@
       "team": "Team CTO 1",
       "level": "3",
       "kpi_ticket": 1200.0,
-      "slg_kh": 411.8,
-      "pct_kpi_ticket": 0.343166666666667,
+      "slg_kh": 412.8,
+      "pct_kpi_ticket": 0.344,
       "kpi_cv": 1250.0,
-      "slg_cv": 446.8,
-      "pct_kpi_cv": 0.35744,
+      "slg_cv": 447.8,
+      "pct_kpi_cv": 0.35824,
       "no_ticket_2ht": 6,
-      "pct_kpi_tong": 0.350303333333333
+      "pct_kpi_tong": 0.35112
     },
     {
       "id": 9,
-      "ma": "8818",
-      "name": "Đoàn Thị Ngọc Duyên",
-      "full_name": "8818 - Đoàn Thị Ngọc Duyên - Customer Service - CTO",
-      "team": "Team CTO 1",
-      "level": "1",
-      "kpi_ticket": 630.0,
-      "slg_kh": 185.8,
-      "pct_kpi_ticket": 0.294920634920635,
-      "kpi_cv": 665.0,
-      "slg_cv": 212.3,
-      "pct_kpi_cv": 0.319248120300752,
-      "no_ticket_2ht": 19,
-      "pct_kpi_tong": 0.307084377610693
-    },
-    {
-      "id": 10,
       "ma": "8284",
       "name": "Lê Nhựt Toàn",
       "full_name": "8284 - Lê Nhựt Toàn - Customer Service - CTO",
       "team": "Team CTO 1",
       "level": "3",
       "kpi_ticket": 950.0,
-      "slg_kh": 281.8,
-      "pct_kpi_ticket": 0.296631578947368,
+      "slg_kh": 330.8,
+      "pct_kpi_ticket": 0.348210526315789,
       "kpi_cv": 1100.0,
-      "slg_cv": 333.8,
-      "pct_kpi_cv": 0.303454545454545,
-      "no_ticket_2ht": 45,
-      "pct_kpi_tong": 0.300043062200957
+      "slg_cv": 387.8,
+      "pct_kpi_cv": 0.352545454545455,
+      "no_ticket_2ht": 48,
+      "pct_kpi_tong": 0.350377990430622
+    },
+    {
+      "id": 10,
+      "ma": "8818",
+      "name": "Đoàn Thị Ngọc Duyên",
+      "full_name": "8818 - Đoàn Thị Ngọc Duyên - Customer Service - CTO",
+      "team": "Team CTO 1",
+      "level": "1",
+      "kpi_ticket": 630.0,
+      "slg_kh": 206.0,
+      "pct_kpi_ticket": 0.326984126984127,
+      "kpi_cv": 665.0,
+      "slg_cv": 237.0,
+      "pct_kpi_cv": 0.356390977443609,
+      "no_ticket_2ht": 22,
+      "pct_kpi_tong": 0.341687552213868
     },
     {
       "id": 11,
@@ -185,13 +185,13 @@
       "team": "Team CTO 1",
       "level": "2",
       "kpi_ticket": 770.0,
-      "slg_kh": 139.6,
-      "pct_kpi_ticket": 0.181298701298701,
+      "slg_kh": 170.6,
+      "pct_kpi_ticket": 0.221558441558442,
       "kpi_cv": 805.0,
-      "slg_cv": 153.6,
-      "pct_kpi_cv": 0.190807453416149,
+      "slg_cv": 189.6,
+      "pct_kpi_cv": 0.235527950310559,
       "no_ticket_2ht": 0,
-      "pct_kpi_tong": 0.186053077357425
+      "pct_kpi_tong": 0.2285431959345
     },
     {
       "id": 13,
@@ -208,6 +208,22 @@
       "pct_kpi_cv": 0.00916666666666667,
       "no_ticket_2ht": 0,
       "pct_kpi_tong": 0.00997549019607843
+    },
+    {
+      "id": 14,
+      "ma": "8163",
+      "name": "Ngô Trương Bích Trâm",
+      "full_name": "8163 - Ngô Trương Bích Trâm - Customer Service - HCM",
+      "team": "Team CTO 1",
+      "level": "3",
+      "kpi_ticket": 1200.0,
+      "slg_kh": 1.0,
+      "pct_kpi_ticket": 0.000833333333333333,
+      "kpi_cv": 1250.0,
+      "slg_cv": 1.0,
+      "pct_kpi_cv": 0.0008,
+      "no_ticket_2ht": 0,
+      "pct_kpi_tong": 0.000816666666666667
     }
   ],
   "hs_ca_truc": [
@@ -221,22 +237,22 @@
           "pct_kpi": 0.0008
         },
         "S": {
-          "hours": 7.5,
-          "cv": 27.8,
-          "kh": 25.8,
-          "pct_kpi": 0.0224
+          "hours": 9.0,
+          "cv": 34.8,
+          "kh": 30.8,
+          "pct_kpi": 0.0274
         },
         "HCS": {
-          "hours": 24.5,
-          "cv": 221.5,
-          "kh": 183.5,
-          "pct_kpi": 0.1686
+          "hours": 28.0,
+          "cv": 247.6,
+          "kh": 208.6,
+          "pct_kpi": 0.19
         },
         "TR": {
-          "hours": 8.0,
-          "cv": 16.0,
-          "kh": 9.0,
-          "pct_kpi": 0.0102
+          "hours": 10.0,
+          "cv": 17.0,
+          "kh": 10.0,
+          "pct_kpi": 0.0111
         },
         "HCC": {
           "hours": 23.75,
@@ -251,10 +267,10 @@
           "pct_kpi": 0.0276
         },
         "Total": {
-          "hours": 75.75,
-          "cv": 479.6,
-          "kh": 369.6,
-          "pct_kpi": 0.3525
+          "hours": 82.75,
+          "cv": 513.7,
+          "kh": 400.7,
+          "pct_kpi": 0.3797
         }
       }
     },
@@ -268,16 +284,16 @@
           "pct_kpi": 0.0
         },
         "S": {
-          "hours": 6.0,
-          "cv": 5.2,
-          "kh": 5.2,
-          "pct_kpi": 0.008
+          "hours": 7.5,
+          "cv": 7.2,
+          "kh": 7.2,
+          "pct_kpi": 0.0111
         },
         "HCS": {
-          "hours": 24.5,
-          "cv": 80.2,
-          "kh": 75.2,
-          "pct_kpi": 0.12
+          "hours": 28.0,
+          "cv": 88.4,
+          "kh": 81.4,
+          "pct_kpi": 0.1311
         },
         "TR": {
           "hours": 4.0,
@@ -286,10 +302,10 @@
           "pct_kpi": 0.0074
         },
         "HCC": {
-          "hours": 33.25,
-          "cv": 84.7,
-          "kh": 70.2,
-          "pct_kpi": 0.1194
+          "hours": 38.0,
+          "cv": 99.2,
+          "kh": 82.2,
+          "pct_kpi": 0.1398
         },
         "T": {
           "hours": 20.0,
@@ -298,10 +314,10 @@
           "pct_kpi": 0.0522
         },
         "Total": {
-          "hours": 87.75,
-          "cv": 212.3,
-          "kh": 185.8,
-          "pct_kpi": 0.3071
+          "hours": 97.5,
+          "cv": 237.0,
+          "kh": 206.0,
+          "pct_kpi": 0.3417
         }
       }
     },
@@ -309,10 +325,10 @@
       "user_name": "Hồ Hồng Nhi",
       "shifts": {
         "Khác": {
-          "hours": 4.75,
-          "cv": 3.6,
-          "kh": 3.6,
-          "pct_kpi": 0.0029
+          "hours": 9.5,
+          "cv": 4.6,
+          "kh": 4.6,
+          "pct_kpi": 0.0038
         },
         "S": {
           "hours": 4.5,
@@ -345,10 +361,10 @@
           "pct_kpi": 0.1104
         },
         "Total": {
-          "hours": 93.5,
-          "cv": 446.8,
-          "kh": 411.8,
-          "pct_kpi": 0.3503
+          "hours": 98.25,
+          "cv": 447.8,
+          "kh": 412.8,
+          "pct_kpi": 0.3511
         }
       }
     },
@@ -368,34 +384,34 @@
           "pct_kpi": 0.0045
         },
         "HCS": {
-          "hours": 17.5,
-          "cv": 92.5,
-          "kh": 75.0,
-          "pct_kpi": 0.0815
+          "hours": 21.0,
+          "cv": 108.7,
+          "kh": 89.7,
+          "pct_kpi": 0.0966
         },
         "TR": {
-          "hours": 8.0,
-          "cv": 16.1,
-          "kh": 14.1,
-          "pct_kpi": 0.0147
+          "hours": 10.0,
+          "cv": 17.1,
+          "kh": 15.1,
+          "pct_kpi": 0.0157
         },
         "HCC": {
-          "hours": 28.5,
-          "cv": 143.2,
-          "kh": 125.7,
-          "pct_kpi": 0.1312
+          "hours": 33.25,
+          "cv": 179.0,
+          "kh": 158.0,
+          "pct_kpi": 0.1645
         },
         "T": {
-          "hours": 24.0,
-          "cv": 77.4,
-          "kh": 62.4,
-          "pct_kpi": 0.068
+          "hours": 28.0,
+          "cv": 78.4,
+          "kh": 63.4,
+          "pct_kpi": 0.069
         },
         "Total": {
-          "hours": 79.5,
-          "cv": 333.8,
-          "kh": 281.8,
-          "pct_kpi": 0.3
+          "hours": 93.75,
+          "cv": 387.8,
+          "kh": 330.8,
+          "pct_kpi": 0.3504
         }
       }
     },
@@ -409,16 +425,16 @@
           "pct_kpi": 0.0008
         },
         "S": {
-          "hours": 10.5,
-          "cv": 36.5,
-          "kh": 52.5,
-          "pct_kpi": 0.0365
+          "hours": 12.0,
+          "cv": 64.5,
+          "kh": 108.5,
+          "pct_kpi": 0.071
         },
         "HCS": {
-          "hours": 24.5,
-          "cv": 158.7,
-          "kh": 203.2,
-          "pct_kpi": 0.1481
+          "hours": 28.0,
+          "cv": 180.5,
+          "kh": 233.5,
+          "pct_kpi": 0.1695
         },
         "TR": {
           "hours": 2.0,
@@ -427,22 +443,22 @@
           "pct_kpi": 0.0014
         },
         "HCC": {
-          "hours": 33.25,
-          "cv": 157.8,
-          "kh": 209.8,
-          "pct_kpi": 0.1505
+          "hours": 38.0,
+          "cv": 198.1,
+          "kh": 288.1,
+          "pct_kpi": 0.1993
         },
         "T": {
-          "hours": 20.0,
-          "cv": 80.4,
-          "kh": 104.9,
-          "pct_kpi": 0.0759
+          "hours": 24.0,
+          "cv": 90.3,
+          "kh": 114.8,
+          "pct_kpi": 0.084
         },
         "Total": {
-          "hours": 90.25,
-          "cv": 436.6,
-          "kh": 572.6,
-          "pct_kpi": 0.4132
+          "hours": 104.0,
+          "cv": 536.6,
+          "kh": 747.1,
+          "pct_kpi": 0.5259
         }
       }
     },
@@ -456,28 +472,28 @@
           "pct_kpi": 0.0
         },
         "S": {
-          "hours": 12.0,
-          "cv": 70.7,
-          "kh": 63.2,
-          "pct_kpi": 0.0487
+          "hours": 13.5,
+          "cv": 87.4,
+          "kh": 75.4,
+          "pct_kpi": 0.0591
         },
         "HCS": {
-          "hours": 28.0,
-          "cv": 198.4,
-          "kh": 186.4,
-          "pct_kpi": 0.1399
+          "hours": 31.5,
+          "cv": 225.6,
+          "kh": 210.6,
+          "pct_kpi": 0.1586
         },
         "TR": {
-          "hours": 8.0,
-          "cv": 13.4,
-          "kh": 11.4,
-          "pct_kpi": 0.009
+          "hours": 10.0,
+          "cv": 19.1,
+          "kh": 14.1,
+          "pct_kpi": 0.012
         },
         "HCC": {
-          "hours": 42.75,
-          "cv": 246.6,
-          "kh": 226.1,
-          "pct_kpi": 0.1718
+          "hours": 47.5,
+          "cv": 283.9,
+          "kh": 261.4,
+          "pct_kpi": 0.1982
         },
         "T": {
           "hours": 16.0,
@@ -486,10 +502,57 @@
           "pct_kpi": 0.0401
         },
         "Total": {
-          "hours": 106.75,
-          "cv": 588.6,
-          "kh": 538.1,
-          "pct_kpi": 0.4095
+          "hours": 118.5,
+          "cv": 675.5,
+          "kh": 612.5,
+          "pct_kpi": 0.4681
+        }
+      }
+    },
+    {
+      "user_name": "Ngô Trương Bích Trâm",
+      "shifts": {
+        "Khác": {
+          "hours": 3.5,
+          "cv": 1.0,
+          "kh": 1.0,
+          "pct_kpi": 0.0008
+        },
+        "S": {
+          "hours": 0.0,
+          "cv": 0.0,
+          "kh": 0.0,
+          "pct_kpi": 0.0
+        },
+        "HCS": {
+          "hours": 0.0,
+          "cv": 0.0,
+          "kh": 0.0,
+          "pct_kpi": 0.0
+        },
+        "TR": {
+          "hours": 0.0,
+          "cv": 0.0,
+          "kh": 0.0,
+          "pct_kpi": 0.0
+        },
+        "HCC": {
+          "hours": 0.0,
+          "cv": 0.0,
+          "kh": 0.0,
+          "pct_kpi": 0.0
+        },
+        "T": {
+          "hours": 0.0,
+          "cv": 0.0,
+          "kh": 0.0,
+          "pct_kpi": 0.0
+        },
+        "Total": {
+          "hours": 3.5,
+          "cv": 1.0,
+          "kh": 1.0,
+          "pct_kpi": 0.0008
         }
       }
     },
@@ -503,16 +566,16 @@
           "pct_kpi": 0.0
         },
         "S": {
-          "hours": 10.5,
-          "cv": 26.2,
-          "kh": 23.2,
-          "pct_kpi": 0.0265
+          "hours": 12.0,
+          "cv": 27.2,
+          "kh": 24.2,
+          "pct_kpi": 0.0276
         },
         "HCS": {
-          "hours": 24.5,
-          "cv": 142.4,
-          "kh": 118.4,
-          "pct_kpi": 0.1395
+          "hours": 28.0,
+          "cv": 160.0,
+          "kh": 134.5,
+          "pct_kpi": 0.1575
         },
         "TR": {
           "hours": 6.0,
@@ -521,22 +584,22 @@
           "pct_kpi": 0.0155
         },
         "HCC": {
-          "hours": 38.0,
-          "cv": 203.1,
-          "kh": 188.6,
-          "pct_kpi": 0.2105
+          "hours": 42.75,
+          "cv": 222.9,
+          "kh": 207.4,
+          "pct_kpi": 0.2313
         },
         "T": {
-          "hours": 16.0,
-          "cv": 62.7,
-          "kh": 53.7,
-          "pct_kpi": 0.0623
+          "hours": 20.0,
+          "cv": 84.0,
+          "kh": 73.0,
+          "pct_kpi": 0.0841
         },
         "Total": {
-          "hours": 95.0,
-          "cv": 450.4,
-          "kh": 396.9,
-          "pct_kpi": 0.4543
+          "hours": 108.75,
+          "cv": 510.1,
+          "kh": 452.1,
+          "pct_kpi": 0.516
         }
       }
     },
@@ -556,22 +619,22 @@
           "pct_kpi": 0.013
         },
         "HCS": {
-          "hours": 17.5,
-          "cv": 50.7,
-          "kh": 45.2,
-          "pct_kpi": 0.0608
+          "hours": 21.0,
+          "cv": 65.4,
+          "kh": 58.4,
+          "pct_kpi": 0.0785
         },
         "TR": {
-          "hours": 0.0,
-          "cv": 0.0,
-          "kh": 0.0,
-          "pct_kpi": 0.0
+          "hours": 2.0,
+          "cv": 3.4,
+          "kh": 2.4,
+          "pct_kpi": 0.0037
         },
         "HCC": {
-          "hours": 23.75,
-          "cv": 63.3,
-          "kh": 57.8,
-          "pct_kpi": 0.0768
+          "hours": 28.5,
+          "cv": 81.2,
+          "kh": 73.2,
+          "pct_kpi": 0.098
         },
         "T": {
           "hours": 16.0,
@@ -580,10 +643,10 @@
           "pct_kpi": 0.0353
         },
         "Total": {
-          "hours": 63.25,
-          "cv": 153.6,
-          "kh": 139.6,
-          "pct_kpi": 0.1861
+          "hours": 73.5,
+          "cv": 189.6,
+          "kh": 170.6,
+          "pct_kpi": 0.2285
         }
       }
     },
@@ -603,16 +666,16 @@
           "pct_kpi": 0.0027
         },
         "HCS": {
-          "hours": 24.5,
-          "cv": 146.4,
-          "kh": 116.4,
-          "pct_kpi": 0.1071
+          "hours": 28.0,
+          "cv": 153.2,
+          "kh": 121.2,
+          "pct_kpi": 0.1118
         },
         "TR": {
-          "hours": 8.0,
-          "cv": 29.6,
-          "kh": 24.1,
-          "pct_kpi": 0.0219
+          "hours": 10.0,
+          "cv": 31.8,
+          "kh": 25.3,
+          "pct_kpi": 0.0233
         },
         "HCC": {
           "hours": 38.0,
@@ -627,10 +690,10 @@
           "pct_kpi": 0.109
         },
         "Total": {
-          "hours": 99.0,
-          "cv": 528.2,
-          "kh": 459.2,
-          "pct_kpi": 0.4026
+          "hours": 104.5,
+          "cv": 537.2,
+          "kh": 465.2,
+          "pct_kpi": 0.4087
         }
       }
     },
@@ -650,34 +713,34 @@
           "pct_kpi": 0.0104
         },
         "HCS": {
-          "hours": 24.5,
-          "cv": 73.6,
-          "kh": 54.6,
-          "pct_kpi": 0.0987
+          "hours": 28.0,
+          "cv": 84.6,
+          "kh": 64.6,
+          "pct_kpi": 0.1149
         },
         "TR": {
-          "hours": 2.0,
-          "cv": 0.5,
-          "kh": 0.0,
-          "pct_kpi": 0.0004
+          "hours": 4.0,
+          "cv": 1.5,
+          "kh": 1.0,
+          "pct_kpi": 0.0019
         },
         "HCC": {
-          "hours": 38.0,
-          "cv": 119.3,
-          "kh": 106.8,
-          "pct_kpi": 0.1745
+          "hours": 42.75,
+          "cv": 134.3,
+          "kh": 118.8,
+          "pct_kpi": 0.1953
         },
         "T": {
-          "hours": 32.0,
-          "cv": 89.5,
-          "kh": 78.0,
-          "pct_kpi": 0.1292
+          "hours": 36.0,
+          "cv": 91.5,
+          "kh": 80.0,
+          "pct_kpi": 0.1323
         },
         "Total": {
-          "hours": 101.0,
-          "cv": 291.4,
-          "kh": 246.4,
-          "pct_kpi": 0.4147
+          "hours": 115.25,
+          "cv": 320.4,
+          "kh": 271.4,
+          "pct_kpi": 0.4563
         }
       }
     },
@@ -785,16 +848,16 @@
           "pct_kpi": 0.001
         },
         "S": {
-          "hours": 10.5,
-          "cv": 53.9,
-          "kh": 43.4,
-          "pct_kpi": 0.0473
+          "hours": 12.0,
+          "cv": 54.9,
+          "kh": 44.4,
+          "pct_kpi": 0.0483
         },
         "HCS": {
-          "hours": 24.5,
-          "cv": 144.1,
-          "kh": 125.1,
-          "pct_kpi": 0.1313
+          "hours": 28.0,
+          "cv": 165.6,
+          "kh": 143.1,
+          "pct_kpi": 0.1506
         },
         "TR": {
           "hours": 8.0,
@@ -803,33 +866,33 @@
           "pct_kpi": 0.0183
         },
         "HCC": {
-          "hours": 33.25,
-          "cv": 183.5,
-          "kh": 160.5,
-          "pct_kpi": 0.1679
+          "hours": 38.0,
+          "cv": 204.0,
+          "kh": 180.0,
+          "pct_kpi": 0.1875
         },
         "T": {
-          "hours": 8.0,
-          "cv": 27.2,
-          "kh": 19.7,
-          "pct_kpi": 0.0227
+          "hours": 12.0,
+          "cv": 39.7,
+          "kh": 29.7,
+          "pct_kpi": 0.0337
         },
         "Total": {
-          "hours": 84.25,
-          "cv": 431.0,
-          "kh": 366.0,
-          "pct_kpi": 0.3885
+          "hours": 98.0,
+          "cv": 486.5,
+          "kh": 414.5,
+          "pct_kpi": 0.4393
         }
       }
     }
   ],
   "summary": {
-    "total_staff": 13,
-    "avg_kpi": 32.89,
-    "total_ticket": 4225.4,
-    "total_cv": 4689.4,
-    "total_ticket_2ht": 332,
-    "top_performer": "Nguyễn Hửu Thuận",
-    "top_kpi": 45.43
+    "total_staff": 14,
+    "avg_kpi": 34.02,
+    "total_ticket": 4742.3,
+    "total_cv": 5180.3,
+    "total_ticket_2ht": 358,
+    "top_performer": "Lê Thị Trúc Linh",
+    "top_kpi": 52.59
   }
 }
